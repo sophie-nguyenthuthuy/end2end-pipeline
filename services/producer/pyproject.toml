@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 dependencies = [
   "confluent-kafka[avro,schemaregistry]==2.5.3",
   "fastavro==1.9.5",
-  "structlog==24.4.0",
+  "structlog==25.5.0",
   "opentelemetry-api==1.27.0",
   "opentelemetry-sdk==1.27.0",
   "opentelemetry-exporter-otlp-proto-grpc==1.27.0",
