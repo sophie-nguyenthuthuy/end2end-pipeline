@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.14-slim
 
 # PySpark 3.5 runs on Java 17. `default-jre-headless` installs the Debian-default
 # JRE and sets the `/usr/lib/jvm/default-java` alternatives symlink, so JAVA_HOME
