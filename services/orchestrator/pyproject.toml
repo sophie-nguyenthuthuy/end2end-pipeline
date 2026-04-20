@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "Dagster assets + jobs for the end2end pipeline (ingest → PySpark analysis → ClickHouse report)."
 requires-python = ">=3.12"
 dependencies = [
-  "dagster==1.9.5",
-  "dagster-webserver==1.9.5",
+  "dagster==1.13.1",
+  "dagster-webserver==1.13.1",
   "pyspark==3.5.3",
   "clickhouse-connect==0.8.1",
   "pyarrow==17.0.0",
