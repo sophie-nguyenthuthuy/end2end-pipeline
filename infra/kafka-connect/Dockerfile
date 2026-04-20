@@ -1,4 +1,4 @@
-FROM confluentinc/cp-kafka-connect:7.6.1
+FROM confluentinc/cp-kafka-connect:8.2.0
 
 USER root
 
